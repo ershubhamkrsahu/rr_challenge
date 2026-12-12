@@ -1,3 +1,5 @@
+> **Recovered project:** This repository was recovered from my previously banned GitHub account [@ShubhamKumarSahu-svg](https://github.com/ShubhamKumarSahu-svg) and is now maintained by [@ershubhamkrsahu](https://github.com/ershubhamkrsahu).
+
 # rr_challenge
 
 > **Live demo:** [https://rr-challenge-ershubhamkrsahu.vercel.app](https://rr-challenge-ershubhamkrsahu.vercel.app)
