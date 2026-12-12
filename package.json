@@ -26,5 +26,10 @@
   "devDependencies": {
     "concurrently": "^3.5.0",
     "nodemon": "^1.12.1"
+  },
+  "author": {
+    "name": "ershubhamkrsahu",
+    "email": "er.shubhamkrsahu@gmail.com",
+    "url": "https://github.com/ershubhamkrsahu"
   }
 }
